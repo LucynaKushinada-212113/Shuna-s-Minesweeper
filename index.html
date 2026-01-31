@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friendly Minesweeper</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="game-container">
+        <h1>🌱 やさしいマインスイーパー 🌱</h1>
+
+        <div class="main-layout">
+            <div class="game-area">
+                <div class="header">
+                    <div class="status-panel">
+                        <span id="BombCounter">💣 25</span>
+                        <button id="ResetBtn" class="emoji-btn">🙂</button>
+                        <span id="Timer">⏱️ 000</span>
+                    </div>
+                </div>
+
+                <div id="Grid" class="grid"></div>
+
+                <div class="controls">
+                    <button id="AssistBtn" class="assist-btn">✨ アシスト機能を使う ✨</button>
+                    <div class="description-box">
+                        <h3>📖 マインスイーパーの遊び方</h3>
+                        <ul>
+                            <li><strong>数字の意味：</strong> そのマスの周り（8方向）に隠れている地雷の数です。</li>
+                            <li><strong>「0」の意味：</strong> 周りに地雷は一つもありません！</li>
+                            <li><strong>旗（🚩）：</strong> 右クリックで「ここは地雷だ！」という目印を置けます。</li>
+                            <li><strong>クリア条件：</strong> 地雷以外の全てのマスを開けるとクリアです！</li>
+                        </ul>
+                        <p class="assist-hint">※アシスト機能を使うと、右側に理由が表示されます。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-sidebar">
+                <div class="logic-panel">
+                    <h3>💡 アシスト解説</h3>
+                    <div id="LogicLog" class="logic-log">
+                        <p class="placeholder">ここにアシストの理由が表示されます。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
